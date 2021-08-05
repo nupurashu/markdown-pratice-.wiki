@@ -1,0 +1,13 @@
+# How to create a free blog with WordPress.
+  It is a user friendly platform which helps in building a unique website.
+
+# What is WordPress? 
+  WordPress is free and most popular way to create your own website or blog.
+
+# How to create an account? 
+  Steps to create an account:- 
+  (1) Enter/Write email address.
+  (2) Choose a username.
+  (3) Choose a password. 
+  (4) Click on create your account. 
+
