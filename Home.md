@@ -12,3 +12,7 @@
   (4) Click on create your account. 
   
 ![how to create an account](https://github.com/nupurashu/markdown-pratice-/blob/main/Screenshot%20(13).png)
+
+# Let's get your site a domain.  
+  Type the domain you want here.
+  
