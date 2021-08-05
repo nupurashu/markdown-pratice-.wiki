@@ -11,4 +11,4 @@
   (3) Choose a password. 
   (4) Click on create your account. 
   
-
+![how to create an account](https://github.com/nupurashu/markdown-pratice-/blob/main/Screenshot%20(13).png)
