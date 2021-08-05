@@ -10,4 +10,5 @@
   (2) Choose a username.
   (3) Choose a password. 
   (4) Click on create your account. 
+  
 
