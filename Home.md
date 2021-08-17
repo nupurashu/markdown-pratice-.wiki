@@ -27,3 +27,10 @@
 ## Click on start
 ## Give name 
 ![name to site](https://github.com/nupurashu/markdown-pratice-/blob/main/Screenshot%20(27).png)
+
+# Create a page 
+## First create some pages (left side of screen) 
+## Add new pages (right side of screen)
+## Choose your layout 
+## Click choose about layout 
+## Then published
