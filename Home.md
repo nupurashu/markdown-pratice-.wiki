@@ -26,3 +26,4 @@
 # Giving name to site:-
 ## Click on start
 ## Give name 
+![name to site](https://github.com/nupurashu/markdown-pratice-/blob/main/Screenshot%20(27).png)
