@@ -34,3 +34,4 @@
 ## Choose your layout 
 ## Click choose about layout 
 ## Then published
+![create a page](https://github.com/nupurashu/markdown-pratice-/blob/main/Screenshot%20(28).png)
