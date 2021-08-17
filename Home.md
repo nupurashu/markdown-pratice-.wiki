@@ -16,7 +16,13 @@
 # Let's get your site a domain.  
   Type the domain you want here.
   ![domain](https://github.com/nupurashu/markdown-pratice-/blob/main/Screenshot%20(16).png)
+
+
   
 ## Then click on 
 ### Not sure yet? Start with a free site 
  ![start with a free site](https://github.com/nupurashu/markdown-pratice-/blob/main/Screenshot%20(17).png)
+
+# Giving name to site:-
+## Click on start
+## Give name 
