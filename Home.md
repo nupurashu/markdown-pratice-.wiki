@@ -40,4 +40,20 @@
 ## Click on Design (left side)
 ## Go on customise
 ## Click on Menu(left side)
-## Click on create New Menu  
+## Click on create New Menu 
+
+# How to Edit the Pages.
+## Click on Pages(on dashboard)
+## Click on Homepage(if you want edit Homepage)
+### (On right side, three dots are there. Click on dots)
+## Click Edit option
+## Double click on BLOCK
+## Click cover
+## Choose your option
+## Click Updates
+
+# How to upload a Post 
+## Click on Post(left side of screen)
+## Open new blank page(write your post)
+## Click Publish
+### Your Post will be uploaded. 
