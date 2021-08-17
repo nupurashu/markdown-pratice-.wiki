@@ -35,3 +35,9 @@
 ## Click choose about layout 
 ## Then published
 ![create a page](https://github.com/nupurashu/markdown-pratice-/blob/main/Screenshot%20(28).png)
+
+# Create a menu
+## Click on Design (left side)
+## Go on customise
+## Click on Menu(left side)
+## Click on create New Menu  
